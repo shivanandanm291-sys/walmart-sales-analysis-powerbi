@@ -19,3 +19,11 @@ This project focuses on analyzing Walmart sales data using Microsoft Power BI. T
 
 ## Author
 Shivanandan M
+
+## Dashboard Preview
+
+### Dashboard 1
+![Dashboard 1](Screenshot%202026-12-06%20185526.png)
+
+### Dashboard 2
+![Dashboard 2](Screenshot%202026-12-06%20185609.png)
